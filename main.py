@@ -26,3 +26,4 @@ if __name__ == "__main__":
     calculate_bmi()
 if __name__ == "__main__":
     calculate_bmi()
+
